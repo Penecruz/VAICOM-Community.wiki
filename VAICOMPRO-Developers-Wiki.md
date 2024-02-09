@@ -5,3 +5,5 @@
 [Setting Up Your Development Platform](https://github.com/Penecruz/VAICOMPRO-Community/wiki/Setting-Up-your-Development-Environment)
 
 [How To Enable Debugging](https://github.com/Penecruz/VAICOMPRO-Community/wiki/How-to-enable-debugging-of-the-VAICOMPRO.dll)
+
+[Code Overview](https://github.com/Penecruz/VAICOMPRO-Community/wiki/Code-Overview)
