@@ -3,3 +3,4 @@
 [Developers Wiki](https://github.com/Penecruz/VAICOMPRO-Community/wiki/VAICOMPRO-Developers-Wiki)
 * [Setting Up Visual Studio](https://github.com/Penecruz/VAICOMPRO-Community/wiki/Setting-Up-your-Development-Environment)
 * [Enable Debugging](https://github.com/Penecruz/VAICOMPRO-Community/wiki/How-to-enable-debugging-of-the-VAICOMPRO.dll)
+* [Code Overview](https://github.com/Penecruz/VAICOMPRO-Community/wiki/Code-Overview)
