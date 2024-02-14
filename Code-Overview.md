@@ -4,7 +4,7 @@ The VaicomPro solution consists five projects VAICOM, RIO, ThemePack, VAICOM_App
 
 VaicomPro interacts with DCS by appending DCS .lua files in the main DCS World installation and installs as a "module" in the Users Saved Games/DCS World folder.
 
-**VAICOM**
+##VAICOM##
 
 VAICOM the main project contains six main sections.
 * The UI - Is the graphical interface that allows configuration of VaicomPro Preferences and other options. It is coded via a ConfigWindow.xaml file that allows graphical based copy and paste, drag and drop coding in Visual Studio. Each tab has an conected GUI.page with the underling code to execute the selections. Resources, images etc are contained in the Resources folder of the project.
