@@ -24,6 +24,22 @@ The AIRIO Extension or Jester Control for the F-14 module by Heatblur
 **ThemePack**
 
 The Chatter extension for adding random real life audio while you are flying. It has themes based on the type of operation you are simulating.
-* Resources - Contains all the .wav files that are randomized. you can add to these put they will require defining by the .resx process to be usable.
+* Resources - Contains all the .wav files that are randomized. you can add to these, however they will require defining by the .resx the resx generated file. To do this you must run resgen.exe and not manually edit the resx file. rebuilding the project will achive the same outcome.
+* Audio Files - must be wav format and saved with an 8000Hz sample rate and 16 bit Mono PCM format. This keeps file sizes low and reduces latency. Volume will need to be matched with existing files to ensure a consistant volme in the theme and across the entire chatter extension.
+* Themes - Are defined by individual resx files and can be added to the chatter.cs file.
+* Auto Selection - is defined in the DCSModules.cs file located in the VAICOM project. It must match the string defined in the resx file name.
+
+**Vaicom App**
+
+The Vaicom_App is a simple heartbeat monitor that will relaunch Voice Attack should it crash or be shutdown. It auto minimises to the system tray and requires manual exiting one it is running.
+* Monitoring is sent and recieved via UDP, you will see the BCN flashing in the VaicomPro UI PTT page indicating that the hearbeat is running.
+* Any hung condition of Voice Attack will cause the Vaicom App to kickstart Voice Attack also.
+
+**VAICOM Installer**
+This project uses Microsoft Visual Installer Projects 2022 as an Extension to package up the consolidated VAICOMPRO.dll (with embedded AIRO.dll and Chatter.dll).
+* Resources - Contain the installer resources includeing a docx version of the vaicomPro Community Manual and PDF versions. The installer will package the PDF version.
+* Auto Updater - Is managed via three files that reside in the installers resources folder VAICOMPRO.zip, Betaupdates.json and updates.json. The zip is only used to load Beta versions of the VaicomPro.dll and Viacompro.exe (app) and is called by the Betaupdates.json. The json must indicate a newer version to trigger the update routine. Updates.json points to the latest GitHub release (zip folder). You must edit this for each release version one the release has been published on GitHub.
+
+
 
 
