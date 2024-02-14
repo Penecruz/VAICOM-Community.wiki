@@ -28,6 +28,7 @@ The Chatter extension for adding random real life audio while you are flying. It
 * Audio Files - must be wav format and saved with an 8000Hz sample rate and 16 bit Mono PCM format. This keeps file sizes low and reduces latency. Volume will need to be matched with existing files to ensure a consistant volme in the theme and across the entire chatter extension.
 * Themes - Are defined by individual resx files and can be added to the chatter.cs file.
 * Auto Selection - is defined in the DCSModules.cs file located in the VAICOM project. It must match the string defined in the resx file name.
+* ThemePack (Chatter) is now embedded in the main VAICOMPRO.dll when it is built so the project does not require to be built or exported with the installer.
 
 **Vaicom App**
 
