@@ -1,1 +1,1 @@
- ### **VAICOMPRO - Community Edition** ### 
+ ### **VAICOM - Community Edition** ### 
