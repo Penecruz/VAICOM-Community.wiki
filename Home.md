@@ -1,5 +1,5 @@
-![InstallBanner](https://github.com/user-attachments/assets/92adb784-8c6f-4b27-a7c0-58ed489e62c7)
-![Vaicom-discord-Serverguide](https://github.com/Penecruz/VAICOMPRO-Community/assets/73371761/99fdc33a-06bc-46ed-b58a-0da3ce3944be)
+![Vaicom GitHub Banner](https://github.com/user-attachments/assets/3caa6fff-a57e-44fa-b1f0-3c117feea152)
 
 [VAICOMPRO-Developer Wiki](https://github.com/Penecruz/VAICOMPRO-Community/wiki/VAICOMPRO-Developers-Wiki)
+
 
