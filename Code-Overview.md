@@ -2,7 +2,7 @@
 
 The VaicomPro solution consists five projects VAICOM, RIO, ThemePack, VAICOM_App and VAICOM_Installer. Versioning across all projects is managed by Directory.Buil.Targets.cs that sits in the main solution. When the soulution is built, ThemePack and RIO are embedded in the main VAICOMPRO.dll. Even though we still call them extensions they are now included as a single .dll aput controlled from the Extension tab of the VaicompPro UI.
 
-VaicomPro interacts with DCS by appending DCS .lua files in the main DCS World installation and installs as a "module" in the Users Saved Games/DCS World folder.
+Vaicom interacts with DCS by appending DCS .lua files in the main DCS World installation and installs as a "module" in the Users Saved Games/DCS World folder.
 
 **VAICOM**
 
