@@ -1,6 +1,7 @@
-![Vaicom-discord-Serverguide](https://github.com/Penecruz/VAICOMPRO-Community/assets/73371761/99fdc33a-06bc-46ed-b58a-0da3ce3944be)
 
-**Welcome to the VAICOMPRO-Community Developers wiki!**
+![Vaicom GitHub Banner](https://github.com/user-attachments/assets/8d53fcf4-2455-45af-b003-401b8c5c7cdf)
+
+**Welcome to the VAICOM-Community Developers wiki!**
 
 [Setting Up Your Development Platform](https://github.com/Penecruz/VAICOMPRO-Community/wiki/Setting-Up-your-Development-Environment)
 
